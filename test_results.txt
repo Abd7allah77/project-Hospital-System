@@ -1,0 +1,610 @@
+######################################################################
+# ADMIN (root) - all 10 options
+# user: root
+######################################################################
+
+Enter your choice (0-10): 1
+Path under /hospital (example: admin): admin
+total 12
+drwx------ 2 root root 4096 Dec 17 22:45 .
+drwxr-xr-x 6 root root 4096 Dec 17 22:42 ..
+-rw------- 1 root root   69 Dec 17 22:46 admin_notes.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 1
+Path under /hospital (example: admin): policies
+total 12
+drwxr-xr-x 2 root root 4096 Dec 17 22:42 .
+drwxr-xr-x 6 root root 4096 Dec 17 22:42 ..
+-rw-r--r-- 1 root root  115 Dec 17 22:46 hospital_policy.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 2
+Path under /hospital: policies/hospital_policy.txt
+Permission mode (example 750): 644
+Permissions changed.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 2
+Path under /hospital: doctors/doctor_notes.txt
+Permission mode (example 750): 999
+Invalid mode. Only digits 0-7 are accepted.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 4
+Existing target path under /hospital (example: policies/hospital_policy.txt): policies/hospital_policy.txt
+New link path under /hospital (example: doctors/policy_link): doctors/policy_link
+Symbolic link created.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 4
+Existing target path under /hospital (example: policies/hospital_policy.txt): policies/hospital_policy.txt
+New link path under /hospital (example: doctors/policy_link): patients/patient1/policy_link
+Symbolic link created.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): c
+Target path under /hospital: doctors/lab_reports
+File or directory? (f/d): d
+Directory created.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): c
+Target path under /hospital: admin/old_logs.txt
+File or directory? (f/d): f
+File created.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 7
+File path under /hospital: doctors/doctor_notes.txt
+Overwrite (>) or append (>>)? (w/a): a
+Enter one line of text: Admin log: system audit done
+File updated successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 9
+File path under /hospital: admin/admin_notes.txt
+View with cat, head, or tail? (c/h/t): h
+Admin Notes
+Confidential administrative file. Only root can read it.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 5
+Source path under /hospital: admin/old_logs.txt
+Destination path under /hospital: doctors/lab_reports/backup_logs.txt
+Copied successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 6
+Source path under /hospital: doctors/lab_reports/backup_logs.txt
+Destination path under /hospital: doctors/lab_reports/archived_logs.txt
+Moved successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 10
+Search by name or content? (n/c): n
+File/directory name pattern (example: *.txt): *.txt
+/hospital/admin/old_logs.txt
+/hospital/admin/admin_notes.txt
+/hospital/patients/patient1/record_moved.txt
+/hospital/patients/patient1/record.txt
+/hospital/patients/patient2/record.txt
+/hospital/doctors/lab_reports/archived_logs.txt
+/hospital/doctors/doctor_notes.txt
+/hospital/policies/hospital_policy.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 10
+Search by name or content? (n/c): c
+Text to search for: Policy
+/hospital/policies/hospital_policy.txt:1:Hospital Policy
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): d
+Target path under /hospital: admin
+This top-level folder is protected and cannot be deleted.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): d
+Target path under /hospital: admin/old_logs.txt
+Are you sure you want to delete it? (y/n): y
+File deleted.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): abc
+Invalid input. Enter a number from 0 to 10.
+
+Enter your choice (0-10): 
+Invalid input. Enter a number from 0 to 10.
+
+Enter your choice (0-10): 99
+Invalid choice. Enter a number from 0 to 10.
+
+Enter your choice (0-10): 0
+Exiting Hospital Management System. Goodbye!
+
+
+######################################################################
+# DOCTOR (doctor1)
+# user: doctor1
+######################################################################
+
+Enter your choice (0-10): 1
+Path under /hospital (example: doctors or patients/patient1): doctors
+total 16
+drwxrws--- 3 root    hospitaldoctors 4096 Dec 17 22:46 .
+drwxr-xr-x 6 root    root            4096 Dec 17 22:42 ..
+-rw-rw-r-- 1 doctor1 hospitaldoctors   84 Dec 17 22:46 doctor_notes.txt
+drwxrwsr-x 2 root    hospitaldoctors 4096 Dec 17 22:46 lab_reports
+lrwxrwxrwx 1 root    hospitaldoctors   38 Dec 17 22:46 policy_link -> /hospital/policies/hospital_policy.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 1
+Path under /hospital (example: doctors or patients/patient1): patients
+total 16
+drwxr-x--x 4 root     hospitaldoctors 4096 Dec 17 22:42 .
+drwxr-xr-x 6 root     root            4096 Dec 17 22:42 ..
+drwxrws--- 2 patient1 hospitaldoctors 4096 Dec 17 22:46 patient1
+drwxrws--- 2 patient2 hospitaldoctors 4096 Dec 17 22:42 patient2
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 1
+Path under /hospital (example: doctors or patients/patient1): patients/patient1
+total 16
+drwxrws--- 2 patient1 hospitaldoctors 4096 Dec 17 22:46 .
+drwxr-x--x 4 root     hospitaldoctors 4096 Dec 17 22:42 ..
+lrwxrwxrwx 1 root     hospitaldoctors   38 Dec 17 22:46 policy_link -> /hospital/policies/hospital_policy.txt
+-rw-rw-r-- 1 patient1 hospitaldoctors   82 Dec 17 22:46 record.txt
+-rw-rw-r-- 1 patient1 hospitaldoctors  163 Dec 17 22:45 record_moved.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 1
+Path under /hospital (example: doctors or patients/patient1): admin
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 9
+File path under /hospital: doctors/policy_link
+View with cat, head, or tail? (c/h/t): c
+Hospital Policy
+Only authorized staff can access administrative files.
+Patients may only access their own records.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 7
+File path under /hospital: patients/patient1/record.txt
+Overwrite (>) or append (>>)? (w/a): a
+Enter one line of text: Treatment: rest and fluids for 3 days
+File updated successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 7
+File path under /hospital: doctors/doctor_notes.txt
+Overwrite (>) or append (>>)? (w/a): a
+Enter one line of text: Doctor note: ward round at 9am
+File updated successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 7
+File path under /hospital: doctors/doctor_notes.txt
+Overwrite (>) or append (>>)? (w/a): x
+Choose w (overwrite) or a (append). Nothing was changed.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): c
+Target path under /hospital: doctors/reports
+File or directory? (f/d): d
+Directory created.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): c
+Target path under /hospital: patients/patient1/doctor_file.txt
+Your role cannot create/delete in this location.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 5
+Source path under /hospital: patients/patient1/record.txt
+Destination path under /hospital: doctors/reports/record_review.txt
+Copied successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 6
+Source path under /hospital: doctors/reports/record_review.txt
+Destination path under /hospital: doctors/reports/record_archived.txt
+Moved successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): d
+Target path under /hospital: doctors/reports
+Are you sure you want to delete it? (y/n): y
+It is a directory. Delete it with all its content? (y/n): y
+Directory deleted.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 8
+Alias: (a)dd, (l)ist, (r)un? a
+Alias name (letters/numbers/_ only): ll
+Command (example: ls -la /hospital/doctors): ls -la /hospital/doctors
+Alias saved in /home/doctor1/.bashrc (it works in new shells; use option 'r' to run it here).
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 8
+Alias: (a)dd, (l)ist, (r)un? l
+Saved aliases:
+  alias ll='ls -alF'
+  alias la='ls -A'
+  alias l='ls -CF'
+  alias alert='notify-send --urgency=low -i "$([ $? = 0 ] && echo terminal || echo error)" "$(history|tail -n1|sed -e '\''s/^\s*[0-9]\+\s*//;s/[;&|]\s*alert$//'\'')"'
+  alias ll='ls -la /hospital/doctors'
+  alias ll='ls -la /hospital/doctors'
+  alias ll='ls -la /hospital/doctors'
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 8
+Alias: (a)dd, (l)ist, (r)un? r
+Alias name to run: ll
+Running: ls -la /hospital/doctors
+total 16
+drwxrws--- 3 root    hospitaldoctors 4096 Dec 17 22:47 .
+drwxr-xr-x 6 root    root            4096 Dec 17 22:42 ..
+-rw-rw-r-- 1 doctor1 hospitaldoctors  115 Dec 17 22:46 doctor_notes.txt
+drwxrwsr-x 2 root    hospitaldoctors 4096 Dec 17 22:46 lab_reports
+lrwxrwxrwx 1 root    hospitaldoctors   38 Dec 17 22:46 policy_link -> /hospital/policies/hospital_policy.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 8
+Alias: (a)dd, (l)ist, (r)un? a
+Alias name (letters/numbers/_ only): bad
+Command (example: ls -la /hospital/doctors): rm -rf /
+Rejected. Allowed first words: ls cat head tail find grep pwd whoami id date stat du wc echo,
+and only letters, digits and  space _ . / - * , = : @ %  characters.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 10
+Search by name or content? (n/c): c
+Text to search for: Treatment
+/hospital/patients/patient1/record_moved.txt:3:Treatment: rest and fluids for 3 days
+/hospital/patients/patient1/record.txt:3:Treatment: rest and fluids for 3 days
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 10
+Search by name or content? (n/c): n
+File/directory name pattern (example: *.txt): record*
+/hospital/patients/patient1/record_moved.txt
+/hospital/patients/patient1/record.txt
+/hospital/patients/patient2/record.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 2
+Only the Administrator can change permissions.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 4
+Only the Administrator can create shared symbolic links.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 0
+Exiting Hospital Management System. Goodbye!
+
+
+######################################################################
+# PATIENT 1 (patient1)
+# user: patient1
+######################################################################
+
+Enter your choice (0-10): 1
+Path under /hospital (example: patients/<your username>): patients/patient1
+total 16
+drwxrws--- 2 patient1 hospitaldoctors 4096 Dec 17 22:46 .
+drwxr-x--x 4 root     hospitaldoctors 4096 Dec 17 22:42 ..
+lrwxrwxrwx 1 root     hospitaldoctors   38 Dec 17 22:46 policy_link -> /hospital/policies/hospital_policy.txt
+-rw-rw-r-- 1 patient1 hospitaldoctors  120 Dec 17 22:46 record.txt
+-rw-rw-r-- 1 patient1 hospitaldoctors  163 Dec 17 22:45 record_moved.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 1
+Path under /hospital (example: patients/<your username>): patients/patient2
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 1
+Path under /hospital (example: patients/<your username>): admin
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 1
+Path under /hospital (example: patients/<your username>): doctors
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 9
+File path under /hospital: patients/patient1/record.txt
+View with cat, head, or tail? (c/h/t): c
+Patient: patient1
+Record: Sample patient record for OS permissions demonstration.
+Treatment: rest and fluids for 3 days
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 9
+File path under /hospital: patients/patient1/policy_link
+View with cat, head, or tail? (c/h/t): c
+Hospital Policy
+Only authorized staff can access administrative files.
+Patients may only access their own records.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 7
+File path under /hospital: patients/patient1/record.txt
+Overwrite (>) or append (>>)? (w/a): a
+Enter one line of text: Patient note: I still feel a mild headache
+File updated successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 7
+File path under /hospital: patients/patient1/record.txt
+Overwrite (>) or append (>>)? (w/a): x
+Choose w (overwrite) or a (append). Nothing was changed.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 9
+File path under /hospital: patients/patient1/record.txt
+View with cat, head, or tail? (c/h/t): t
+Patient: patient1
+Record: Sample patient record for OS permissions demonstration.
+Treatment: rest and fluids for 3 days
+Patient note: I still feel a mild headache
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): c
+Target path under /hospital: patients/patient1/my_notes.txt
+File or directory? (f/d): f
+File created.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): c
+Target path under /hospital: patients/patient2/hack.txt
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 5
+Source path under /hospital: patients/patient1/record.txt
+Destination path under /hospital: patients/patient1/record_copy.txt
+Copied successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 6
+Source path under /hospital: patients/patient1/record_copy.txt
+Destination path under /hospital: patients/patient1/record_moved.txt
+Moved successfully.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 6
+Source path under /hospital: patients/patient1/record_moved.txt
+Destination path under /hospital: patients/patient2/stolen.txt
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 5
+Source path under /hospital: patients/patient2/record.txt
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 8
+Alias: (a)dd, (l)ist, (r)un? a
+Alias name (letters/numbers/_ only): mine
+Command (example: ls -la /hospital/doctors): ls -la /hospital/patients/patient1
+Alias saved in /home/patient1/.bashrc (it works in new shells; use option 'r' to run it here).
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 8
+Alias: (a)dd, (l)ist, (r)un? r
+Alias name to run: mine
+Running: ls -la /hospital/patients/patient1
+total 16
+drwxrws--- 2 patient1 hospitaldoctors 4096 Dec 17 22:47 .
+drwxr-x--x 4 root     hospitaldoctors 4096 Dec 17 22:42 ..
+-rw-rw-r-- 1 patient1 hospitaldoctors    0 Dec 17 22:47 my_notes.txt
+lrwxrwxrwx 1 root     hospitaldoctors   38 Dec 17 22:46 policy_link -> /hospital/policies/hospital_policy.txt
+-rw-rw-r-- 1 patient1 hospitaldoctors  163 Dec 17 22:47 record.txt
+-rw-rw-r-- 1 patient1 hospitaldoctors  163 Dec 17 22:47 record_moved.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 10
+Search by name or content? (n/c): c
+Text to search for: headache
+/hospital/patients/patient1/record_moved.txt:4:Patient note: I still feel a mild headache
+/hospital/patients/patient1/record.txt:4:Patient note: I still feel a mild headache
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 10
+Search by name or content? (n/c): n
+File/directory name pattern (example: *.txt): *.txt
+/hospital/patients/patient1/record_moved.txt
+/hospital/patients/patient1/my_notes.txt
+/hospital/patients/patient1/record.txt
+/hospital/policies/hospital_policy.txt
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): d
+Target path under /hospital: patients/patient1
+This top-level folder is protected and cannot be deleted.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 3
+Create or delete? (c/d): d
+Target path under /hospital: patients/patient1/my_notes.txt
+Are you sure you want to delete it? (y/n): y
+File deleted.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 2
+Only the Administrator can change permissions.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 4
+Only the Administrator can create shared symbolic links.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 7
+File path under /hospital: doctors/doctor_notes.txt
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 9
+File path under /hospital: ../etc/passwd
+Invalid path. Enter a relative path under /hospital; '..' is not allowed.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 0
+Exiting Hospital Management System. Goodbye!
+
+
+######################################################################
+# PATIENT 2 (patient2) - cannot see patient1
+# user: patient2
+######################################################################
+
+Enter your choice (0-10): 1
+Path under /hospital (example: patients/<your username>): patients/patient1
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 9
+File path under /hospital: patients/patient1/record.txt
+Access denied for your role.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 9
+File path under /hospital: patients/patient2/record.txt
+View with cat, head, or tail? (c/h/t): c
+Patient: patient2
+Record: Sample patient record for OS permissions demonstration.
+
+Press Enter to return to the menu...
+
+Enter your choice (0-10): 0
+Exiting Hospital Management System. Goodbye!
+
+
+######################################################################
+# LINUX-LEVEL PERMISSION CHECKS (outside the C program)
+######################################################################
+$ (patient2) ls /hospital/patients/patient1
+ls: cannot open directory '/hospital/patients/patient1': Permission denied
+
+$ (patient2) cat /hospital/patients/patient1/record.txt
+cat: /hospital/patients/patient1/record.txt: Permission denied
+
+$ (patient2) ls /hospital/patients
+ls: cannot open directory '/hospital/patients': Permission denied
+
+$ (patient1) ls /hospital/doctors
+ls: cannot open directory '/hospital/doctors': Permission denied
+
+$ (patient1) cat /hospital/admin/admin_notes.txt
+cat: /hospital/admin/admin_notes.txt: Permission denied
+
+$ (patient1) echo hack >> /hospital/policies/hospital_policy.txt
+bash: line 1: /hospital/policies/hospital_policy.txt: Permission denied
+
+$ (doctor1) cat /hospital/admin/admin_notes.txt
+cat: /hospital/admin/admin_notes.txt: Permission denied
+
+$ (doctor1) cat /hospital/patients/patient2/record.txt
+Patient: patient2
+Record: Sample patient record for OS permissions demonstration.
+
+$ (doctor1) ls /hospital/patients
+patient1
+patient2
+
+$ (root) ls -ld /hospital/* /hospital/patients/*
+drwx------ 2 root     root            4096 Dec 17 22:46 /hospital/admin
+drwxrws--- 3 root     hospitaldoctors 4096 Dec 17 22:47 /hospital/doctors
+drwxr-x--x 4 root     hospitaldoctors 4096 Dec 17 22:42 /hospital/patients
+drwxrws--- 2 patient1 hospitaldoctors 4096 Dec 17 22:47 /hospital/patients/patient1
+drwxrws--- 2 patient2 hospitaldoctors 4096 Dec 17 22:42 /hospital/patients/patient2
+drwxr-xr-x 2 root     root            4096 Dec 17 22:42 /hospital/policies
+
+
+######################################################################
+# UNCONFIGURED ACCOUNT (no hospital group)
+# user: nobody_test
+######################################################################
+Your Linux account is not configured for this project.
+Run setup.sh, then use root (Administrator), doctor1, patient1 or patient2.
+
