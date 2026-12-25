@@ -1,4 +1,4 @@
-# Hospital Management System — OS Task 1
+# Hospital Management System —
 
 A terminal-based C program demonstrating Linux file management and permissions for three roles:
 - Administrator: Linux `root`
